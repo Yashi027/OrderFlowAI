@@ -1,0 +1,11 @@
+﻿sheet,field,meaning_and_caveat
+raw_messages,message_id,Unique synthetic message identifier
+raw_messages,raw_message,Generated WhatsApp-style text; not an actual customer message
+raw_messages,expected_items_json,Gold-labelled expected extraction output for evaluation
+raw_messages,ambiguity_label,Expected clarification condition; do not auto-confirm
+raw_messages,split,Suggested train/validation/test partition; preserve test set
+labelled_order_items,quantity,Quantity expressed in demo order unit; no pack conversion assumed
+product_catalog,internal_sku,"Internal demo identifier, not ITC/Parle distributor SKU"
+product_catalog,pack_size,Must be verified with distributor; intentionally not invented
+product_catalog,mrp_inr / trade_price_inr,Blank because current prices vary and were not supplied
+customers,customer_name,Fictional retailer label; no real identity or phone number

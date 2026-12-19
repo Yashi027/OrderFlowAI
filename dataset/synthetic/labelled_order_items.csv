@@ -1,0 +1,201 @@
+﻿message_id,line_no,customer_id,company,brand,canonical_product_name,quantity,unit,expected_status,ground_truth_note
+MSG-0001,1,RET-001,ITC,Bingo!,Bingo! Tedhe Medhe,2,pack,valid,none
+MSG-0001,2,RET-001,Parle,Parle-G,Parle-G Gold,20,case,valid,
+MSG-0002,1,RET-002,Parle,Hide & Seek,Hide & Seek Biscuits,10,box,valid,none
+MSG-0003,1,RET-003,ITC,Sunfeast,Sunfeast Mom's Magic,5,pack,valid,none
+MSG-0003,2,RET-003,ITC,Candyman,Candyman Toffees,1,carton,valid,
+MSG-0004,1,RET-004,Parle,Hide & Seek,Hide & Seek Biscuits,10,box,valid,none
+MSG-0004,2,RET-004,ITC,Aashirvaad,Aashirvaad Atta,3,case,valid,
+MSG-0005,1,RET-005,ITC,Sunrise,Sunrise Jeera Powder,3,box,valid,none
+MSG-0006,1,RET-006,ITC,Sunfeast,Sunfeast Bounce,10,pack,valid,none
+MSG-0006,2,RET-006,ITC,Bingo!,Bingo! Mad Angles,12,box,valid,
+MSG-0007,1,RET-007,ITC,Bingo!,Bingo! Potato Chips,2,case,valid,none
+MSG-0007,2,RET-007,Parle,Parle,Monaco Biscuits,5,case,valid,
+MSG-0008,1,RET-008,Parle,Parle-G,Parle-G Gold,12,pack,valid,none
+MSG-0008,2,RET-008,Parle,Parle,Monaco Biscuits,2,pack,valid,
+MSG-0009,1,RET-009,ITC,Classmate,Classmate Notebooks,1,piece,valid,none
+MSG-0009,2,RET-009,Parle,Parle,Parle Coconut Biscuits,3,pack,valid,
+MSG-0009,3,RET-009,Parle,Parle-G,Parle-G Gluco Biscuits,6,carton,valid,
+MSG-0010,1,RET-010,ITC,Sunrise,Sunrise Jeera Powder,1,carton,valid,none
+MSG-0011,1,RET-011,Parle,Parle-G,Parle-G Gluco Biscuits,10,carton,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0011,2,RET-011,Parle,Parle,20-20 Cookies,2,box,valid,
+MSG-0012,1,RET-012,Parle,Parle,Monaco Biscuits,4,box,valid,none
+MSG-0012,2,RET-012,Parle,Parle-G,Parle-G Gluco Biscuits,8,carton,valid,
+MSG-0013,1,RET-013,ITC,Sunfeast,Sunfeast Mom's Magic,20,pack,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0013,2,RET-013,Parle,Parle-G,Parle-G Gold,20,carton,valid,
+MSG-0014,1,RET-014,ITC,Candyman,Candyman Toffees,2,box,valid,none
+MSG-0015,1,RET-015,ITC,Aashirvaad,Aashirvaad Besan,12,pack,valid,none
+MSG-0015,2,RET-015,Parle,Parle,KrackJack Biscuits,10,carton,valid,
+MSG-0015,3,RET-015,Parle,Parle,20-20 Cookies,20,box,valid,
+MSG-0016,1,RET-001,Parle,Hide & Seek,Hide & Seek Biscuits,4,carton,valid,none
+MSG-0016,2,RET-001,Parle,Parle-G,Parle-G Royale,8,carton,valid,
+MSG-0017,1,RET-002,Parle,Parle-G,Parle-G Gold,4,pack,needs_clarification,Unspecified Parle product; clarification required
+MSG-0017,2,RET-002,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,20,carton,valid,
+MSG-0017,3,RET-002,ITC,Sunfeast,Sunfeast Dark Fantasy,2,pack,valid,
+MSG-0018,1,RET-003,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,20,box,valid,none
+MSG-0018,2,RET-003,Parle,Happy Happy,Happy Happy Cakes,10,case,valid,
+MSG-0019,1,RET-004,Parle,Parle,Parle Coconut Biscuits,5,carton,valid,none
+MSG-0019,2,RET-004,Parle,Parle-G,Parle-G Gold,10,carton,valid,
+MSG-0020,1,RET-005,ITC,Sunfeast,Sunfeast Mom's Magic,5,case,valid,none
+MSG-0020,2,RET-005,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,3,case,valid,
+MSG-0021,1,RET-006,Parle,Parle-G,Parle-G Royale,10,pack,valid,none
+MSG-0022,1,RET-007,ITC,Sunfeast,Sunfeast Mom's Magic,3,carton,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0023,1,RET-008,Parle,Parle,Monaco Biscuits,3,case,valid,none
+MSG-0023,2,RET-008,ITC,Aashirvaad,Aashirvaad Besan,1,pack,valid,
+MSG-0024,1,RET-009,Parle,Parle,Parle Coconut Biscuits,1,carton,valid,none
+MSG-0025,1,RET-010,Parle,Parle,Parle Coconut Biscuits,8,pack,valid,none
+MSG-0025,2,RET-010,ITC,Aashirvaad,Aashirvaad Atta,2,box,valid,
+MSG-0026,1,RET-011,ITC,Sunfeast,Sunfeast Bounce,12,case,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0026,2,RET-011,ITC,Aashirvaad,Aashirvaad Atta,5,pack,valid,
+MSG-0027,1,RET-012,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,6,carton,valid,none
+MSG-0027,2,RET-012,Parle,Parle-G,Parle-G Gluco Biscuits,5,box,valid,
+MSG-0028,1,RET-013,ITC,Classmate,Classmate Notebooks,8,piece,valid,none
+MSG-0029,1,RET-014,ITC,Classmate,Classmate Notebooks,2,piece,valid,none
+MSG-0029,2,RET-014,ITC,Sunfeast,Sunfeast Bounce,3,carton,valid,
+MSG-0029,3,RET-014,ITC,Sunfeast,Sunfeast Dark Fantasy,8,carton,valid,
+MSG-0030,1,RET-015,ITC,Bingo!,Bingo! Potato Chips,2,pack,valid,none
+MSG-0030,2,RET-015,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,2,case,valid,
+MSG-0031,1,RET-001,ITC,Bingo!,Bingo! Potato Chips,10,box,valid,none
+MSG-0031,2,RET-001,Parle,Parle-G,Parle-G Royale,1,case,valid,
+MSG-0032,1,RET-002,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,1,case,valid,none
+MSG-0032,2,RET-002,Parle,Parle,Monaco Biscuits,5,pack,valid,
+MSG-0032,3,RET-002,ITC,Bingo!,Bingo! Tedhe Medhe,1,case,valid,
+MSG-0033,1,RET-003,Parle,Parle,Monaco Biscuits,12,carton,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0033,2,RET-003,ITC,Aashirvaad,Aashirvaad Besan,5,carton,valid,
+MSG-0033,3,RET-003,Parle,Parle-G,Parle-G Royale,4,case,valid,
+MSG-0034,1,RET-004,ITC,Sunfeast,Sunfeast Dark Fantasy,8,carton,needs_clarification,Unspecified Parle product; clarification required
+MSG-0034,2,RET-004,Parle,Parle,20-20 Cookies,3,case,valid,
+MSG-0035,1,RET-005,ITC,Aashirvaad,Aashirvaad Besan,10,pack,valid,none
+MSG-0035,2,RET-005,Parle,Parle-G,Parle-G Gold,20,box,valid,
+MSG-0035,3,RET-005,ITC,Candyman,Candyman Toffees,4,box,valid,
+MSG-0036,1,RET-006,ITC,Sunrise,Sunrise Jeera Powder,10,case,valid,none
+MSG-0037,1,RET-007,ITC,Classmate,Classmate Notebooks,5,piece,valid,none
+MSG-0037,2,RET-007,ITC,Sunfeast,Sunfeast Marie Light,2,case,valid,
+MSG-0038,1,RET-008,Parle,Parle,Monaco Biscuits,10,pack,valid,none
+MSG-0039,1,RET-009,ITC,Bingo!,Bingo! Potato Chips,10,case,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0039,2,RET-009,Parle,Parle,KrackJack Biscuits,12,case,valid,
+MSG-0040,1,RET-010,Parle,Parle-G,Parle-G Gold,8,pack,valid,none
+MSG-0040,2,RET-010,ITC,Aashirvaad,Aashirvaad Atta,4,case,valid,
+MSG-0041,1,RET-011,Parle,Parle,20-20 Cookies,6,case,valid,none
+MSG-0041,2,RET-011,Parle,Parle-G,Parle-G Gold,4,pack,valid,
+MSG-0042,1,RET-012,Parle,Parle-G,Parle-G Gold,1,carton,valid,none
+MSG-0043,1,RET-013,Parle,Parle-G,Parle-G Gluco Biscuits,3,pack,valid,none
+MSG-0044,1,RET-014,ITC,Classmate,Classmate Notebooks,8,piece,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0044,2,RET-014,ITC,Sunrise,Sunrise Jeera Powder,12,case,valid,
+MSG-0045,1,RET-015,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,20,case,valid,none
+MSG-0046,1,RET-001,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,12,pack,valid,none
+MSG-0046,2,RET-001,ITC,Sunfeast,Sunfeast Mom's Magic,10,box,valid,
+MSG-0047,1,RET-002,ITC,Sunfeast,Sunfeast Bounce,2,carton,valid,none
+MSG-0047,2,RET-002,ITC,Sunfeast,Sunfeast Marie Light,12,pack,valid,
+MSG-0048,1,RET-003,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,2,box,valid,none
+MSG-0048,2,RET-003,ITC,Sunfeast,Sunfeast Dark Fantasy,2,carton,valid,
+MSG-0049,1,RET-004,Parle,Parle,KrackJack Biscuits,6,carton,valid,none
+MSG-0049,2,RET-004,ITC,Aashirvaad,Aashirvaad Besan,2,pack,valid,
+MSG-0050,1,RET-005,ITC,Aashirvaad,Aashirvaad Atta,1,box,valid,none
+MSG-0050,2,RET-005,ITC,Sunfeast,Sunfeast Mom's Magic,6,case,valid,
+MSG-0051,1,RET-006,ITC,Bingo!,Bingo! Potato Chips,8,pack,needs_clarification,Unspecified Parle product; clarification required
+MSG-0051,2,RET-006,ITC,Candyman,Candyman Toffees,4,pack,valid,
+MSG-0051,3,RET-006,Parle,Hide & Seek,Hide & Seek Biscuits,8,case,valid,
+MSG-0052,1,RET-007,Parle,Parle,Parle Rusk,3,box,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0052,2,RET-007,Parle,Happy Happy,Happy Happy Cakes,2,pack,valid,
+MSG-0052,3,RET-007,Parle,Parle,Parle Coconut Biscuits,6,case,valid,
+MSG-0053,1,RET-008,Parle,Hide & Seek,Hide & Seek Biscuits,5,case,valid,none
+MSG-0053,2,RET-008,Parle,Parle-G,Parle-G Royale,4,carton,valid,
+MSG-0054,1,RET-009,ITC,Sunfeast,Sunfeast Bounce,20,carton,valid,none
+MSG-0054,2,RET-009,Parle,Parle-G,Parle-G Royale,2,case,valid,
+MSG-0054,3,RET-009,ITC,Sunfeast,Sunfeast Marie Light,8,carton,valid,
+MSG-0055,1,RET-010,Parle,Parle,Monaco Biscuits,5,pack,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0056,1,RET-011,Parle,Parle-G,Parle-G Royale,5,box,valid,none
+MSG-0056,2,RET-011,ITC,Bingo!,Bingo! Mad Angles,5,pack,valid,
+MSG-0057,1,RET-012,ITC,Sunfeast,Sunfeast Mom's Magic,8,pack,valid,none
+MSG-0057,2,RET-012,Parle,Hide & Seek,Hide & Seek Biscuits,4,pack,valid,
+MSG-0057,3,RET-012,ITC,Sunfeast,Sunfeast Bounce,10,carton,valid,
+MSG-0058,1,RET-013,ITC,Aashirvaad,Aashirvaad Besan,20,carton,valid,none
+MSG-0059,1,RET-014,Parle,Parle,20-20 Cookies,4,carton,valid,none
+MSG-0059,2,RET-014,ITC,Bingo!,Bingo! Tedhe Medhe,20,carton,valid,
+MSG-0060,1,RET-015,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,10,pack,valid,none
+MSG-0061,1,RET-001,ITC,Sunfeast,Sunfeast Marie Light,1,case,valid,none
+MSG-0061,2,RET-001,Parle,Parle,Parle Coconut Biscuits,12,case,valid,
+MSG-0062,1,RET-002,Parle,Parle,Monaco Biscuits,3,carton,valid,none
+MSG-0062,2,RET-002,Parle,Parle,KrackJack Biscuits,10,pack,valid,
+MSG-0063,1,RET-003,Parle,Happy Happy,Happy Happy Cakes,4,case,valid,none
+MSG-0063,2,RET-003,ITC,Sunfeast,Sunfeast Dark Fantasy,10,case,valid,
+MSG-0063,3,RET-003,Parle,Parle,Parle Coconut Biscuits,2,box,valid,
+MSG-0064,1,RET-004,Parle,Parle,KrackJack Biscuits,4,box,valid,none
+MSG-0064,2,RET-004,Parle,Hide & Seek,Hide & Seek Biscuits,4,carton,valid,
+MSG-0064,3,RET-004,ITC,Bingo!,Bingo! Mad Angles,6,box,valid,
+MSG-0065,1,RET-005,ITC,Sunfeast,Sunfeast Mom's Magic,1,box,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0065,2,RET-005,Parle,Parle-G,Parle-G Gluco Biscuits,3,box,valid,
+MSG-0065,3,RET-005,Parle,Parle,Monaco Biscuits,10,case,valid,
+MSG-0066,1,RET-006,ITC,Bingo!,Bingo! Tedhe Medhe,1,box,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0067,1,RET-007,Parle,Parle-G,Parle-G Gold,3,case,valid,none
+MSG-0067,2,RET-007,ITC,Sunfeast,Sunfeast Dark Fantasy,8,carton,valid,
+MSG-0067,3,RET-007,ITC,Aashirvaad,Aashirvaad Besan,3,pack,valid,
+MSG-0068,1,RET-008,ITC,Classmate,Classmate Notebooks,12,piece,needs_clarification,Unspecified Parle product; clarification required
+MSG-0068,2,RET-008,ITC,Bingo!,Bingo! Tedhe Medhe,5,pack,valid,
+MSG-0069,1,RET-009,Parle,Parle,Parle Rusk,2,box,valid,none
+MSG-0070,1,RET-010,ITC,Sunfeast,Sunfeast Marie Light,10,case,valid,none
+MSG-0070,2,RET-010,ITC,Bingo!,Bingo! Tedhe Medhe,2,pack,valid,
+MSG-0070,3,RET-010,ITC,Sunfeast,Sunfeast Bounce,6,box,valid,
+MSG-0071,1,RET-011,Parle,Parle,Parle Coconut Biscuits,5,carton,valid,none
+MSG-0071,2,RET-011,Parle,Parle,20-20 Cookies,1,box,valid,
+MSG-0072,1,RET-012,Parle,Parle,Parle Coconut Biscuits,2,pack,valid,none
+MSG-0073,1,RET-013,ITC,Bingo!,Bingo! Tedhe Medhe,5,carton,valid,none
+MSG-0073,2,RET-013,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,10,carton,valid,
+MSG-0074,1,RET-014,Parle,Parle,Monaco Biscuits,2,carton,valid,none
+MSG-0074,2,RET-014,ITC,Aashirvaad,Aashirvaad Atta,6,carton,valid,
+MSG-0074,3,RET-014,ITC,Bingo!,Bingo! Tedhe Medhe,6,pack,valid,
+MSG-0075,1,RET-015,Parle,Hide & Seek,Hide & Seek Biscuits,2,pack,valid,none
+MSG-0076,1,RET-001,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,3,case,valid,none
+MSG-0076,2,RET-001,ITC,Candyman,Candyman Toffees,3,case,valid,
+MSG-0077,1,RET-002,ITC,Classmate,Classmate Notebooks,5,piece,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0077,2,RET-002,ITC,Sunfeast,Sunfeast Bounce,6,carton,valid,
+MSG-0077,3,RET-002,Parle,Parle,KrackJack Biscuits,10,case,valid,
+MSG-0078,1,RET-003,ITC,Classmate,Classmate Notebooks,20,piece,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0078,2,RET-003,ITC,Sunfeast,Sunfeast Bounce,6,case,valid,
+MSG-0079,1,RET-004,ITC,Sunfeast,Sunfeast Dark Fantasy,2,pack,valid,none
+MSG-0079,2,RET-004,Parle,Parle-G,Parle-G Gluco Biscuits,10,box,valid,
+MSG-0079,3,RET-004,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,1,box,valid,
+MSG-0080,1,RET-005,ITC,Sunfeast,Sunfeast Dark Fantasy,12,case,valid,none
+MSG-0081,1,RET-006,Parle,Parle,Monaco Biscuits,1,carton,valid,none
+MSG-0082,1,RET-007,ITC,Aashirvaad,Aashirvaad Besan,10,box,valid,none
+MSG-0082,2,RET-007,ITC,Bingo!,Bingo! Mad Angles,3,box,valid,
+MSG-0083,1,RET-008,Parle,Hide & Seek,Hide & Seek Biscuits,8,case,valid,none
+MSG-0084,1,RET-009,Parle,Parle,Parle Coconut Biscuits,3,case,valid,none
+MSG-0084,2,RET-009,ITC,Bingo!,Bingo! Mad Angles,10,carton,valid,
+MSG-0084,3,RET-009,Parle,Parle,Parle Rusk,3,pack,valid,
+MSG-0085,1,RET-010,Parle,Parle,KrackJack Biscuits,10,carton,needs_clarification,Unspecified Parle product; clarification required
+MSG-0086,1,RET-011,ITC,Sunfeast YiPPee!,YiPPee! Power Up Atta Noodles,2,pack,valid,none
+MSG-0086,2,RET-011,ITC,Sunfeast,Sunfeast Bounce,10,case,valid,
+MSG-0087,1,RET-012,Parle,Hide & Seek,Hide & Seek Biscuits,3,carton,valid,none
+MSG-0087,2,RET-012,Parle,Parle,Parle Coconut Biscuits,3,pack,valid,
+MSG-0087,3,RET-012,Parle,Parle-G,Parle-G Royale,3,box,valid,
+MSG-0088,1,RET-013,ITC,Bingo!,Bingo! Mad Angles,3,pack,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0089,1,RET-014,ITC,Sunfeast,Sunfeast Marie Light,1,box,valid,none
+MSG-0089,2,RET-014,ITC,Sunfeast,Sunfeast Mom's Magic,3,box,valid,
+MSG-0090,1,RET-015,Parle,Hide & Seek,Hide & Seek Biscuits,5,carton,valid,none
+MSG-0090,2,RET-015,Parle,Happy Happy,Happy Happy Cakes,10,case,valid,
+MSG-0091,1,RET-001,ITC,Sunrise,Sunrise Jeera Powder,5,case,needs_clarification,Pack size reference unresolved without prior order context
+MSG-0091,2,RET-001,ITC,Bingo!,Bingo! Mad Angles,3,box,valid,
+MSG-0091,3,RET-001,ITC,Sunfeast,Sunfeast Marie Light,2,case,valid,
+MSG-0092,1,RET-002,ITC,Bingo!,Bingo! Mad Angles,5,case,valid,none
+MSG-0092,2,RET-002,ITC,Candyman,Candyman Toffees,10,box,valid,
+MSG-0092,3,RET-002,Parle,Hide & Seek,Hide & Seek Biscuits,4,case,valid,
+MSG-0093,1,RET-003,Parle,Parle,Monaco Biscuits,3,case,valid,none
+MSG-0093,2,RET-003,ITC,Sunfeast,Sunfeast Dark Fantasy,3,carton,valid,
+MSG-0094,1,RET-004,ITC,Bingo!,Bingo! Mad Angles,8,box,valid,none
+MSG-0094,2,RET-004,Parle,Parle,Monaco Biscuits,6,box,valid,
+MSG-0094,3,RET-004,ITC,Aashirvaad,Aashirvaad Atta,4,carton,valid,
+MSG-0095,1,RET-005,Parle,Parle,Parle Coconut Biscuits,4,box,valid,none
+MSG-0096,1,RET-006,Parle,Parle,20-20 Cookies,6,case,valid,none
+MSG-0096,2,RET-006,ITC,Bingo!,Bingo! Potato Chips,12,pack,valid,
+MSG-0096,3,RET-006,Parle,Happy Happy,Happy Happy Cakes,10,case,valid,
+MSG-0097,1,RET-007,ITC,Sunfeast,Sunfeast Mom's Magic,6,box,valid,none
+MSG-0098,1,RET-008,Parle,Parle-G,Parle-G Gold,3,box,valid,none
+MSG-0098,2,RET-008,Parle,Happy Happy,Happy Happy Cakes,20,box,valid,
+MSG-0098,3,RET-008,Parle,Parle-G,Parle-G Gluco Biscuits,8,carton,valid,
+MSG-0099,1,RET-009,ITC,Sunfeast YiPPee!,YiPPee! Magic Masala Noodles,20,box,needs_clarification,Quantity missing/unclear; clarification required
+MSG-0099,2,RET-009,ITC,Sunrise,Sunrise Jeera Powder,12,box,valid,
+MSG-0099,3,RET-009,ITC,Classmate,Classmate Notebooks,10,piece,valid,
+MSG-0100,1,RET-010,ITC,Aashirvaad,Aashirvaad Atta,4,case,valid,none
+MSG-0100,2,RET-010,ITC,Bingo!,Bingo! Potato Chips,10,carton,valid,

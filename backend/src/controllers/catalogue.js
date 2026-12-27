@@ -1,5 +1,38 @@
 import CatalogueProduct from "../models/CatalogueProduct.js";
 import { audit } from "../services/audit.js";
+
+const FIELDS = [
+  "sku",
+  "company",
+  "brand",
+  "productName",
+  "aliases",
+  "orderUnit",
+  "packSize",
+  "mrp",
+  "tradePrice",
+  "sourceNote",
+];
+
+function pick(body) {
+  const data = Object.fromEntries(
+    FIELDS.filter((k) => body[k] !== undefined).map((k) => [k, body[k]]),
+  );
+  for (const k of ["mrp", "tradePrice"]) {
+    if (data[k] === "") data[k] = null;
+    if (data[k] != null && !(Number(data[k]) >= 0))
+      throw Object.assign(new Error("Prices must be zero or more"), {
+        status: 400,
+      });
+  }
+  if (data.aliases !== undefined)
+    data.aliases = []
+      .concat(data.aliases)
+      .map((a) => String(a).trim())
+      .filter(Boolean);
+  return data;
+}
+
 export async function listCatalogue(req, res, next) {
   try {
     const products = await CatalogueProduct.find()
@@ -10,68 +43,86 @@ export async function listCatalogue(req, res, next) {
     next(e);
   }
 }
+
 export async function addCatalogueProduct(req, res, next) {
   try {
-    const {
-      sku,
-      company,
-      brand,
-      productName,
-      aliases = [],
-      orderUnit,
-      packSize,
-      mrp,
-      tradePrice,
-      sourceNote,
-    } = req.body;
-    if (!company || !brand || !productName)
+    const data = pick(req.body);
+    if (!data.company || !data.brand || !data.productName)
       return res
         .status(400)
         .json({ message: "Company, brand and product name are required" });
-    const p = await CatalogueProduct.create({
-      sku,
-      company,
-      brand,
-      productName,
-      aliases,
-      orderUnit,
-      packSize,
-      mrp,
-      tradePrice,
-      sourceNote,
-      verified: false,
-    });
-    await audit(req, "catalogue.product.created", "catalogue_product", p._id, {
-      verified: false,
-    });
+    const product = await CatalogueProduct.create({ ...data, verified: false });
+    await audit(
+      req,
+      "catalogue.product.created",
+      "catalogue_product",
+      product._id,
+      { verified: false },
+    );
     res
       .status(201)
       .json({
-        product: p,
+        product,
         message: "Saved as unverified. An admin must verify source details.",
       });
   } catch (e) {
     next(e);
   }
 }
+
+export async function updateCatalogueProduct(req, res, next) {
+  try {
+    const product = await CatalogueProduct.findById(req.params.id);
+    if (!product) return res.status(404).json({ message: "Product not found" });
+    const data = pick(req.body);
+    product.set(data);
+    // Any change to the product details needs a fresh check against the source.
+    const detailsChanged = FIELDS.some((k) => product.isModified(k));
+    if (detailsChanged)
+      product.set({
+        verified: false,
+        verifiedBy: undefined,
+        verifiedAt: undefined,
+      });
+    if (typeof req.body.active === "boolean") product.active = req.body.active;
+    await product.save();
+    await audit(
+      req,
+      "catalogue.product.updated",
+      "catalogue_product",
+      product._id,
+      { changes: data, active: product.active },
+    );
+    res.json({ product });
+  } catch (e) {
+    next(e);
+  }
+}
+
 export async function verifyCatalogueProduct(req, res, next) {
   try {
-    const p = await CatalogueProduct.findById(req.params.id);
-    if (!p) return res.status(404).json({ message: "Product not found" });
-    if (!p.sourceNote?.trim())
+    const product = await CatalogueProduct.findById(req.params.id);
+    if (!product) return res.status(404).json({ message: "Product not found" });
+    if (!product.sourceNote?.trim())
       return res
         .status(400)
         .json({
           message: "Add a source/verification note before verification",
         });
-    p.verified = true;
-    p.verifiedBy = req.user._id;
-    p.verifiedAt = new Date();
-    await p.save();
-    await audit(req, "catalogue.product.verified", "catalogue_product", p._id, {
-      sourceNote: p.sourceNote,
+    product.set({
+      verified: true,
+      verifiedBy: req.user._id,
+      verifiedAt: new Date(),
     });
-    res.json({ product: p });
+    await product.save();
+    await audit(
+      req,
+      "catalogue.product.verified",
+      "catalogue_product",
+      product._id,
+      { sourceNote: product.sourceNote },
+    );
+    res.json({ product });
   } catch (e) {
     next(e);
   }

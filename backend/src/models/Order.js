@@ -32,6 +32,9 @@ const schema = new mongoose.Schema({
     enum: ["synthetic_demo", "pilot_real_anonymised", "whatsapp_live"],
     default: "synthetic_demo",
   },
+  approvedBy: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
+  approvedAt: Date,
+  dispatchedAt: Date,
   createdAt: { type: Date, default: Date.now },
   updatedAt: { type: Date, default: Date.now },
 });

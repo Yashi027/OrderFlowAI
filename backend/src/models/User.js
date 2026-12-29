@@ -20,6 +20,7 @@ const schema = new mongoose.Schema(
       default: "operator",
     },
     active: { type: Boolean, default: true },
+    tokenVersion: { type: Number, default: 0 }
   },
   { timestamps: true },
 );
